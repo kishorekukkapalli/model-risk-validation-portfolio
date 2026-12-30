@@ -7,7 +7,7 @@ This repository contains end-to-end model validation, backtesting, and governanc
 
 ## Repository Structure
 
-### 1. Market Risk VaR Backtesting & Stress Testing (`01_Market_Risk_VaR_Backtesting/`) — *In Progress*
+### 1. Market Risk VaR Backtesting & Stress Testing (`01_Market_Risk_VaR_Backtesting/`) — *Live*
 * **Objective:** Independent backtesting of 99% Historical VaR, Parametric Normal VaR, and Expected Shortfall (ES) on NIFTY 50 & USD/INR exposures.
 * **Methods:** SQLite data hygiene pipelines, 250-day rolling VaR windows, Basel Traffic-Light exception classification, Kupiec POF test, and Cholesky-correlated Monte Carlo stress simulations.
 
